@@ -7,7 +7,6 @@ import pandas
 learning_rate = 0.001
 num_epochs = 10
 batch_size = 100
-TF_ENABLE_ONEDNN_OPTS = 0
 # Load MNIST dataset using Keras datasets API
 (x_train, y_train), (x_test, y_test) = tf.keras.datasets.mnist.load_data()
 
